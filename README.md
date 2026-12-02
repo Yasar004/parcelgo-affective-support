@@ -73,6 +73,7 @@ python -m src.evaluate --adapter outputs/support-lora/final --set test
 python -m src.demo --adapter outputs/support-lora/final            # terminal
 python -m src.demo --adapter outputs/support-lora/final --gradio   # web UI with public link
 ```
+On Colab, run pip uninstall -y torchao after installing the requirements, then restart the session (Colab's preinstalled torchao is too old for current PEFT).
 
 For a fast dry run without downloading the classifier models, use
 `--labeler heuristic --max-candidates 3000 --per-class 50` in step 1 and
